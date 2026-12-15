@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="dsh-think-loop-guard showcase banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10141f"/><stop offset="0.58" stop-color="#151b2b"/><stop offset="1" stop-color="#0e1018"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1110 160) rotate(90) scale(230 290)">
+      <stop offset="0" stop-color="#ff9e7a" stop-opacity="0.35"/><stop offset="0.55" stop-color="#ff9e7a" stop-opacity="0.08"/><stop offset="1" stop-color="#ff9e7a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="line" x1="62" y1="0" x2="1218" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9e7a" stop-opacity="0.9"/><stop offset="1" stop-color="#ff9e7a" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .eyebrow{font:600 15px/1 'Cascadia Mono',Consolas,monospace;fill:#ff9e7a;letter-spacing:2.6px}
+      .title{font:800 64px/1 'Segoe UI','Microsoft YaHei',Arial,sans-serif;fill:#f8f1e7;letter-spacing:-1px}
+      .desc{font:400 23px/1 'Segoe UI','Microsoft YaHei',Arial,sans-serif;fill:#cbc5c0}
+      .chip-label{font:700 11px/1 Consolas,monospace;fill:#ffffff;fill-opacity:.52;letter-spacing:1px}
+      .chip-value{font:700 15px/1 Consolas,'Microsoft YaHei',monospace;fill:#ffffff;fill-opacity:.92}
+      .deco-label{font:600 11px/1 Consolas,monospace;fill:#ffffff;fill-opacity:.45;letter-spacing:1.6px}
+    </style>
+  </defs>
+  <rect width="1280" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="26" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="26" fill="url(#glow)"/>
+  <g opacity="0.95">
+    <circle cx="1084" cy="178" r="154" fill="none" stroke="#ff9e7a" stroke-opacity="0.20" stroke-width="2"/>
+    <circle cx="1084" cy="178" r="116" fill="none" stroke="#ff9e7a" stroke-opacity="0.32" stroke-width="2" stroke-dasharray="3 12"/>
+    <circle cx="1084" cy="178" r="76" fill="none" stroke="#ff9e7a" stroke-opacity="0.55" stroke-width="3"/>
+    <circle cx="1084" cy="178" r="46" fill="#ff9e7a" fill-opacity="0.16" stroke="#ff9e7a" stroke-opacity="0.9" stroke-width="2"/>
+    <circle cx="1156" cy="84" r="8" fill="#ff9e7a"/><circle cx="955" cy="230" r="5" fill="#ff9e7a" fill-opacity="0.8"/>
+    <text x="1019" y="64" class="deco-label">SHOWCASE WALL</text>
+    <text x="1176" y="290" class="deco-label">GITHUB</text>
+  </g>
+  <text x="62" y="58" class="eyebrow">SHOWCASE WALL / GITHUB REPO</text>
+  <text x="62" y="143" class="title">dsh-think-loop-guard</text>
+  <rect x="62" y="166" width="310" height="4" rx="2" fill="url(#line)"/>
+  <text x="62" y="228" class="desc">Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry</text><text x="62" y="262" class="desc">the step with a clean attempt.</text>
+  <rect x="62" y="296" width="132" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="79" y="321" class="chip-label">LANG</text><text x="79" y="321" class="chip-value" dx="38">JAVASCRIPT</text><rect x="208" y="296" width="116" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="225" y="321" class="chip-label">LICENSE</text><text x="225" y="321" class="chip-value" dx="59">MIT</text><rect x="338" y="296" width="116" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="355" y="321" class="chip-label">STARS</text><text x="355" y="321" class="chip-value" dx="45">0</text><rect x="468" y="296" width="116" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="485" y="321" class="chip-label">FORKS</text><text x="485" y="321" class="chip-value" dx="45">0</text><rect x="598" y="296" width="156" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="615" y="321" class="chip-label">UPDATED</text><text x="615" y="321" class="chip-value" dx="59">2026-12-15</text>
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="25.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+</svg>

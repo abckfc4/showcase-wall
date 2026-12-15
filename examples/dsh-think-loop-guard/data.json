@@ -1,0 +1,81 @@
+{
+  "site": {
+    "name": "dsh-think-loop-guard",
+    "eyebrow": "REPO SHOWCASE · GITHUB",
+    "heading": "一个仓库，摆明白。",
+    "intro": "Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.",
+    "owner": "abckfc4",
+    "github_user": "abckfc4",
+    "repo": "abckfc4/dsh-think-loop-guard"
+  },
+  "projects": [
+    {
+      "id": "gh-b1828bb5",
+      "title": "dsh-think-loop-guard",
+      "subtitle": "abckfc4/dsh-think-loop-guard",
+      "category": "开源",
+      "accent": "#ff9e7a",
+      "cover": "repo",
+      "status": "已发布",
+      "tags": [
+        "deepseek-harness",
+        "dsh-bundle",
+        "dsh-plugin",
+        "JavaScript",
+        "MIT"
+      ],
+      "summary": "Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.",
+      "description": "Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.",
+      "highlights": [
+        "默认分支：main",
+        "最近推送：2026-12-15",
+        "许可证：MIT"
+      ],
+      "stats": [
+        [
+          "JavaScript",
+          "主要语言"
+        ]
+      ],
+      "command": {
+        "label": "克隆仓库",
+        "text": "git clone https://github.com/abckfc4/dsh-think-loop-guard.git"
+      },
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "href": "https://github.com/abckfc4/dsh-think-loop-guard"
+        }
+      ],
+      "github": {
+        "full_name": "abckfc4/dsh-think-loop-guard",
+        "html_url": "https://github.com/abckfc4/dsh-think-loop-guard",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "license": "MIT",
+        "topics": [
+          "deepseek-harness",
+          "dsh-bundle",
+          "dsh-plugin"
+        ],
+        "default_branch": "main",
+        "pushed_at": "2026-12-15T10:58:58Z",
+        "updated_at": "2026-12-15T10:47:18Z",
+        "open_issues": 0
+      },
+      "repo_url": "https://github.com/abckfc4/dsh-think-loop-guard",
+      "auto_discovered": true
+    }
+  ],
+  "categories": [
+    "开源"
+  ],
+  "counts": {
+    "开源": 1
+  },
+  "generated_at": "2026-12-15 23:24",
+  "github_fetched_at": "2026-12-15 23:24",
+  "github_source": "cache (offline)",
+  "local_repos_scanned": []
+}

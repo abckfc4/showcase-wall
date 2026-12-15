@@ -1,0 +1,318 @@
+{
+  "site": {
+    "name": "作品墙",
+    "eyebrow": "WORKS · 2026",
+    "heading": "把做过的，摆出来。",
+    "intro": "董奥奇的作品墙。开源的、本地跑的、能点能玩的，都挂在这里。重新运行 build.py 时，脚本会去 GitHub 和本地仓库重新核对一遍。",
+    "owner": "董奥奇",
+    "github_user": "abckfc4",
+    "repo": "abckfc4/showcase-wall"
+  },
+  "build": {
+    "out": "dist",
+    "cache": "cache/github.json",
+    "scan_roots": [
+      "../oss"
+    ],
+    "scan_depth": 4,
+    "include_all_github": true,
+    "proxy": ""
+  },
+  "projects": [
+    {
+      "id": "think-loop-guard",
+      "title": "思考去重守卫",
+      "subtitle": "dsh-think-loop-guard",
+      "category": "开源",
+      "accent": "#ff7a45",
+      "cover": "loop",
+      "status": "已发布",
+      "featured": true,
+      "tags": [
+        "DSH 插件",
+        "Node.js",
+        "推理流"
+      ],
+      "summary": "模型开始复读的时候，替整场对话踩一脚刹车。",
+      "description": "给 DeepSeek Harness 写的小型宿主端插件。它盯着模型推理流里的短句、短语和周期性复读，一旦确认循环就中止本次尝试，抛出结构化 THINK_LOOP，再让智能体换一次采样重跑同一步。提示词、对话历史和可见输出都不动。",
+      "highlights": [
+        "监听 11m/stream 与 agent/request-error 两条瀑布流",
+        "只在 reasoning-delta 上判定重复，不改写任何文本",
+        "重试次数有上限，结构化的 THINK_LOOP 便于日志定位",
+        "Node >= 22，无运行时依赖、无构建步骤"
+      ],
+      "stats": [
+        [
+          "14",
+          "项测试通过"
+        ],
+        [
+          "2",
+          "个宿主监听器"
+        ]
+      ],
+      "repo": "abckfc4/dsh-think-loop-guard",
+      "version": "0.1.2",
+      "local_path": "../oss/dsh-think-guard",
+      "command": {
+        "label": "从 GitHub 安装",
+        "text": "dsh plugin --profile desktop add github:abckfc4/dsh-think-loop-guard"
+      },
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "href": "https://github.com/abckfc4/dsh-think-loop-guard"
+        },
+        {
+          "label": "Release v0.1.2",
+          "href": "https://github.com/abckfc4/dsh-think-loop-guard/releases/tag/v0.1.2"
+        }
+      ]
+    },
+    {
+      "id": "memory-tracks",
+      "title": "多轨记忆",
+      "subtitle": "dsh-memory-tracks",
+      "category": "开源",
+      "accent": "#3ecfb2",
+      "cover": "memory",
+      "status": "已发布",
+      "featured": true,
+      "tags": [
+        "DSH 插件",
+        "本地优先",
+        "记忆"
+      ],
+      "summary": "压缩可以降采样，原文不许消失。",
+      "description": "DSH 的上下文压缩会把一段对话折成摘要，折完原话很难找回来。这个插件把每条原话、事实、线索、日记、经验都放进本地公开格式文件里，事实带 ref 指回原话，旧版本用 supersedes 取代而不删除。检索支持 BM25、精确串匹配，也可选本地语义向量 bge-small-zh-v1.5。",
+      "highlights": [
+        "36 个工具：原文、事实、线索、方法卡、情绪、里程碑……",
+        "原话带 rid 可取回原文；事实带 ref 与 supersedes",
+        "JSONL + Markdown 落盘，不锁死在数据库里",
+        "公开版自测 74 项通过，MIT 许可"
+      ],
+      "stats": [
+        [
+          "36",
+          "个工具"
+        ],
+        [
+          "74",
+          "项测试通过"
+        ]
+      ],
+      "repo": "abckfc4/dsh-memory-tracks",
+      "version": "0.9.10",
+      "local_path": "../oss/dsh-memory-tracks",
+      "command": {
+        "label": "克隆仓库",
+        "text": "git clone https://github.com/abckfc4/dsh-memory-tracks.git"
+      },
+      "links": [
+        {
+          "label": "GitHub 仓库",
+          "href": "https://github.com/abckfc4/dsh-memory-tracks"
+        }
+      ]
+    },
+    {
+      "id": "fatfish",
+      "title": "大肥鱼",
+      "subtitle": "QQ 助手",
+      "category": "应用",
+      "accent": "#4a7cff",
+      "cover": "chat",
+      "status": "本地运行",
+      "tags": [
+        "QQ Bot",
+        "大模型",
+        "语音",
+        "识图",
+        "翻唱"
+      ],
+      "summary": "一只住在 QQ 里的 AI：聊天、记忆、语音、识图、画图、翻唱都接在同一张嘴上。",
+      "description": "把 DeepSeek 接进 QQ 的日常助手，也是很多后续功能的第一个入口。消息从 QQ 进来，经 DSH 网关分发到大肥鱼，再按类型回文字、语音或图片。三周的调试之后，它变成每天都能用的东西。",
+      "highlights": [
+        "QQ 消息 → DSH 网关 → 大肥鱼 → 回复",
+        "聊天、记忆、语音、识图 / 画图、翻唱五类常用能力",
+        "11 月 15 日单日 1,440 条消息，是统计区间内最高",
+        "从一句「去帮我操作」开始，当天来回 168 条消息"
+      ],
+      "stats": [
+        [
+          "1,440",
+          "单日消息峰值"
+        ],
+        [
+          "6",
+          "类能力"
+        ]
+      ]
+    },
+    {
+      "id": "voice-lab",
+      "title": "声音工坊",
+      "subtitle": "IndexTTS / Breeze / 翻唱",
+      "category": "工程",
+      "accent": "#8b7dff",
+      "cover": "wave",
+      "status": "本地运行",
+      "tags": [
+        "IndexTTS",
+        "Breeze",
+        "人声分离",
+        "TTS"
+      ],
+      "summary": "从文字到声音，再把一首歌拆开，用固定脚本唱完。",
+      "description": "本地部署 IndexTTS 实现文字转语音，后来接上 Breeze，有四套中文音色可切换。翻唱流水线把人声分离和整首合成写成固定脚本，从现成 exe 换成自写 Python，出了问题能自己定位；固定脚本和参数后，耗时稳定下来。",
+      "highlights": [
+        "四套中文音色：破晓 / 偶像 / 迷糊 / 机灵",
+        "人声分离约 12 秒，整首合成约 110 秒",
+        "人声分离从现成 exe 改为自写 Python",
+        "两套能力都已接入 QQ 助手，可通过消息触发"
+      ],
+      "stats": [
+        [
+          "4",
+          "套中文音色"
+        ],
+        [
+          "12s / 110s",
+          "分离 / 整首"
+        ]
+      ]
+    },
+    {
+      "id": "memory-atlas",
+      "title": "记忆视觉化",
+      "subtitle": "年轮 · 六层关系图",
+      "category": "页面",
+      "accent": "#f6bd4e",
+      "cover": "assets/vault.webp",
+      "gallery": [
+        "assets/vault.webp",
+        "assets/links.webp"
+      ],
+      "status": "本地运行",
+      "tags": [
+        "3D 星图",
+        "关系图",
+        "本地网页"
+      ],
+      "summary": "一万多条原话、几千条事实，摊成两张能放大、能悬停、能翻旧账的图。",
+      "description": "把本地的原文轨、事实轨和方法卡做成两套交互：年轮按时间一圈一圈向外铺，节点的颜色和亮度按类别、使用频次决定；链接页按「原则 → 规律 → 方法卡 → 主题 → 事实 → 触发卡」排成六层关系。",
+      "highlights": [
+        "年轮：一天一圈，半径随时间向外，点密集处是当天聊得多",
+        "蓝点是用户原话，青点是助手回复；琥珀是事实，白环是里程碑",
+        "悬停或点击节点可查看原话与出处",
+        "链接页截图时共 5,105 个节点（含 4,949 条事实），展开 361 个"
+      ],
+      "stats": [
+        [
+          "11,892",
+          "条原话"
+        ],
+        [
+          "5,018",
+          "条事实"
+        ]
+      ]
+    },
+    {
+      "id": "image-lab",
+      "title": "图像管线",
+      "subtitle": "ComfyUI + Illustrious-XL",
+      "category": "工程",
+      "accent": "#ff9e7a",
+      "cover": "assets/ashsm.webp",
+      "status": "本地运行",
+      "tags": [
+        "ComfyUI",
+        "SDXL",
+        "LoRA",
+        "批量出图"
+      ],
+      "summary": "模型、LoRA、参数和脚本钉在一起，一条命令批量出图。",
+      "description": "ComfyUI 上接 Illustrious-XL v2 底模和两套 LoRA（角色 ashx1_v1 + 身体 ax1body_v2）。参数固定为 832×1216、30 步、每批 2 张，8G 显存可跑；通过 API 一条命令批量生成。调试时把最初乱跑的粉发，用正面/负面约束拉回黑短发。",
+      "highlights": [
+        "底模 Illustrious-XL v2；LoRA 角色 ashx1_v1 + 身体 ax1body_v2",
+        "832×1216 · 30 步 · 每批 2 张 · 8G 显存",
+        "ComfyUI API：固定参数，一条命令出一批",
+        "初版出粉发；正面加重黑发约束、负面排粉金银白和长发后稳定"
+      ],
+      "stats": [
+        [
+          "832×1216",
+          "分辨率"
+        ],
+        [
+          "30",
+          "采样步数"
+        ]
+      ]
+    },
+    {
+      "id": "birthday-page",
+      "title": "生日页面",
+      "subtitle": "给家人的第一张网页",
+      "category": "页面",
+      "accent": "#ff6f9f",
+      "cover": "cake",
+      "status": "已完成",
+      "tags": [
+        "HTML / CSS / JS",
+        "交互",
+        "小作品"
+      ],
+      "summary": "一个能点、能按、会出彩蛋的生日页。",
+      "description": "先搭结构，再加交互。第一版因为 CSS 里多出一行声明，让 5 处 opacity 规则没匹配上，文字整页白了半小时；定位到多余的一行修好后，补上了点击反馈、长按彩蛋这些能玩的东西。",
+      "highlights": [
+        "点击有反馈，长按有惊喜",
+        "第一版故障定位并修复约 30 分钟",
+        "后来这套页面代码与模板还能复用"
+      ],
+      "stats": [
+        [
+          "30 分钟",
+          "定位并修复白屏"
+        ],
+        [
+          "2 类",
+          "点击 / 长按交互"
+        ]
+      ]
+    },
+    {
+      "id": "class-report",
+      "title": "AI 使用实践报告",
+      "subtitle": "课堂分享 · 14 页",
+      "category": "展示",
+      "accent": "#d2a354",
+      "cover": "report",
+      "status": "已完成",
+      "tags": [
+        "PPT",
+        "课堂汇报",
+        "2026.12"
+      ],
+      "summary": "把这 47 天做出来的东西，按日期和结果摆到一页页里。",
+      "description": "从 2026.10.29 接入 QQ 到 12.15 两个公开仓库与 Codex for OSS 申请，十几项工作被拆成能讲清楚的页面。文字按客观陈述改过，不煽情；图、数据、截图和演示备注都保留。",
+      "highlights": [
+        "2026.10.29 — 2026.12.15",
+        "包含 QQ 助手、声音翻唱、出图管线、记忆插件与可视化",
+        "最后更新了开源发布与 Codex for OSS 申请",
+        "年轮页同时放整体图（含左下角图例）与局部放大图"
+      ],
+      "stats": [
+        [
+          "14",
+          "页"
+        ],
+        [
+          "47 天",
+          "记录区间"
+        ]
+      ]
+    }
+  ]
+}
