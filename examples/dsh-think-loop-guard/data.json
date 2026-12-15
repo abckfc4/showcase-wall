@@ -2,7 +2,7 @@
   "site": {
     "name": "dsh-think-loop-guard",
     "eyebrow": "REPO SHOWCASE · GITHUB",
-    "heading": "一个仓库，摆明白。",
+    "heading": "一个仓库，摆明白",
     "intro": "Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.",
     "owner": "abckfc4",
     "github_user": "abckfc4",
@@ -74,8 +74,8 @@
   "counts": {
     "开源": 1
   },
-  "generated_at": "2026-12-15 23:24",
-  "github_fetched_at": "2026-12-15 23:24",
-  "github_source": "cache (offline)",
+  "generated_at": "2026-12-15 23:51",
+  "github_fetched_at": "2026-12-15 23:51",
+  "github_source": "online",
   "local_repos_scanned": []
 }

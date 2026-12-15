@@ -2,7 +2,7 @@
   "site": {
     "name": "作品墙",
     "eyebrow": "WORKS · 2026",
-    "heading": "把做过的，摆出来。",
+    "heading": "把做过的，摆出来",
     "intro": "董奥奇的作品墙。开源的、本地跑的、能点能玩的，都挂在这里。重新运行 build.py 时，脚本会去 GitHub 和本地仓库重新核对一遍。",
     "owner": "董奥奇",
     "github_user": "abckfc4",

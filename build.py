@@ -606,7 +606,7 @@ def auto_site(base_site: dict, user: str, profile: dict, repo_count: int) -> dic
     return {
         "name": "作品墙",
         "eyebrow": f"GITHUB · {repo_count} PUBLIC REPOS",
-        "heading": "把公开仓库，摆出来。",
+        "heading": "把公开仓库，摆出来",
         "intro": intro,
         "owner": display,
         "github_user": user,
@@ -620,7 +620,7 @@ def single_site(project: dict) -> dict:
     return {
         "name": project.get("title") or full,
         "eyebrow": "REPO SHOWCASE · GITHUB",
-        "heading": "一个仓库，摆明白。",
+        "heading": "一个仓库，摆明白",
         "intro": project.get("summary") or "由 Showcase Wall 根据 GitHub 仓库信息生成。",
         "owner": owner,
         "github_user": owner,
@@ -786,6 +786,8 @@ def build(args: argparse.Namespace) -> int:
                 p.pop("version")
 
         known_repos = {normalize_repo(p.get("repo")) for p in projects if p.get("repo")}
+        if site.get("repo"):
+            known_repos.add(normalize_repo(site["repo"]))
         if build_cfg.get("include_all_github", True):
             for key, repo in sorted(github_repos.items()):
                 if key in known_repos or (repo.get("fork") and not include_forks) or (repo.get("archived") and not include_archived):

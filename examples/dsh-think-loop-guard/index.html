@@ -63,8 +63,6 @@ button{cursor:pointer}
 h1{font-family:var(--serif);font-weight:900;font-size:clamp(56px,9.2vw,126px);line-height:.96;letter-spacing:-.065em;margin:22px 0 26px;max-width:940px}
 .heading-line{display:block}
 .heading-line.offset{padding-left:.24em}
-.title-dot{display:inline-block;color:var(--accent);transition:transform .25s cubic-bezier(.34,1.56,.64,1);cursor:pointer;transform-origin:20% 80%;border:0;background:none;padding:0 0 0 .02em;font:inherit;line-height:inherit}
-.title-dot:hover{transform:rotate(-18deg) scale(1.14)}
 .hero-intro{max-width:610px;margin:0;color:#4f473d;font-size:clamp(16px,1.55vw,20px);line-height:1.9;text-wrap:pretty}
 .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:30px}
 [hidden]{display:none!important}
@@ -338,7 +336,7 @@ dialog.detail::backdrop{background:rgba(12,9,6,.62);backdrop-filter:blur(8px);-w
       <div class="eyebrow"><span class="eyebrow-dot"></span><span id="eyebrow"></span></div>
       <h1 id="headline">
         <span class="heading-line" id="headlineA">把做过的，</span>
-        <span class="heading-line offset"><span id="headlineB">摆出来</span><button class="title-dot" id="heroDot" type="button" aria-label="点一下">。</button></span>
+        <span class="heading-line offset"><span id="headlineB">摆出来</span></span>
       </h1>
       <p class="hero-intro" id="intro"></p>
       <div class="hero-actions">
@@ -425,7 +423,7 @@ dialog.detail::backdrop{background:rgba(12,9,6,.62);backdrop-filter:blur(8px);-w
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const DATA = {"site":{"name":"dsh-think-loop-guard","eyebrow":"REPO SHOWCASE · GITHUB","heading":"一个仓库，摆明白。","intro":"Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.","owner":"abckfc4","github_user":"abckfc4","repo":"abckfc4/dsh-think-loop-guard"},"projects":[{"id":"gh-b1828bb5","title":"dsh-think-loop-guard","subtitle":"abckfc4/dsh-think-loop-guard","category":"开源","accent":"#ff9e7a","cover":"repo","status":"已发布","tags":["deepseek-harness","dsh-bundle","dsh-plugin","JavaScript","MIT"],"summary":"Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.","description":"Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.","highlights":["默认分支：main","最近推送：2026-12-15","许可证：MIT"],"stats":[["JavaScript","主要语言"]],"command":{"label":"克隆仓库","text":"git clone https://github.com/abckfc4/dsh-think-loop-guard.git"},"links":[{"label":"GitHub 仓库","href":"https://github.com/abckfc4/dsh-think-loop-guard"}],"github":{"full_name":"abckfc4/dsh-think-loop-guard","html_url":"https://github.com/abckfc4/dsh-think-loop-guard","language":"JavaScript","stars":0,"forks":0,"license":"MIT","topics":["deepseek-harness","dsh-bundle","dsh-plugin"],"default_branch":"main","pushed_at":"2026-12-15T10:58:58Z","updated_at":"2026-12-15T10:47:18Z","open_issues":0},"repo_url":"https://github.com/abckfc4/dsh-think-loop-guard","auto_discovered":true}],"categories":["开源"],"counts":{"开源":1},"generated_at":"2026-12-15 23:24","github_fetched_at":"2026-12-15 23:24","github_source":"cache (offline)","local_repos_scanned":[]};
+const DATA = {"site":{"name":"dsh-think-loop-guard","eyebrow":"REPO SHOWCASE · GITHUB","heading":"一个仓库，摆明白","intro":"Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.","owner":"abckfc4","github_user":"abckfc4","repo":"abckfc4/dsh-think-loop-guard"},"projects":[{"id":"gh-b1828bb5","title":"dsh-think-loop-guard","subtitle":"abckfc4/dsh-think-loop-guard","category":"开源","accent":"#ff9e7a","cover":"repo","status":"已发布","tags":["deepseek-harness","dsh-bundle","dsh-plugin","JavaScript","MIT"],"summary":"Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.","description":"Abort degenerate repetition in DeepSeek Harness reasoning streams, then retry the step with a clean attempt.","highlights":["默认分支：main","最近推送：2026-12-15","许可证：MIT"],"stats":[["JavaScript","主要语言"]],"command":{"label":"克隆仓库","text":"git clone https://github.com/abckfc4/dsh-think-loop-guard.git"},"links":[{"label":"GitHub 仓库","href":"https://github.com/abckfc4/dsh-think-loop-guard"}],"github":{"full_name":"abckfc4/dsh-think-loop-guard","html_url":"https://github.com/abckfc4/dsh-think-loop-guard","language":"JavaScript","stars":0,"forks":0,"license":"MIT","topics":["deepseek-harness","dsh-bundle","dsh-plugin"],"default_branch":"main","pushed_at":"2026-12-15T10:58:58Z","updated_at":"2026-12-15T10:47:18Z","open_issues":0},"repo_url":"https://github.com/abckfc4/dsh-think-loop-guard","auto_discovered":true}],"categories":["开源"],"counts":{"开源":1},"generated_at":"2026-12-15 23:51","github_fetched_at":"2026-12-15 23:51","github_source":"online","local_repos_scanned":[]};
 (() => {
   'use strict';
   const $ = (s, el=document) => el.querySelector(s);
@@ -448,7 +446,7 @@ const DATA = {"site":{"name":"dsh-think-loop-guard","eyebrow":"REPO SHOWCASE · 
   $('#brandOwner').textContent = DATA.site.github_user || 'works';
   $('#eyebrow').textContent = DATA.site.eyebrow || 'WORKS · 2026';
   $('#intro').textContent = DATA.site.intro || '';
-  const headParts = (DATA.site.heading || '把做过的，摆出来。').split(/(?<=，)/);
+  const headParts = (DATA.site.heading || '把做过的，摆出来').split(/(?<=，)/);
   if (headParts.length >= 2) {
     $('#headlineA').textContent = headParts[0];
     $('#headlineB').textContent = headParts.slice(1).join('').replace(/[。.!！]$/, '');
@@ -722,24 +720,6 @@ const DATA = {"site":{"name":"dsh-think-loop-guard","eyebrow":"REPO SHOWCASE · 
   });
   const toolbarWrap = $('#toolbarWrap');
   window.addEventListener('scroll', () => { toolbarWrap.classList.toggle('stuck', window.scrollY > 330); }, {passive:true});
-
-  // ---------- easter egg: orange full stop ----------
-  $('#heroDot').addEventListener('click', e => {
-    const r = e.currentTarget.getBoundingClientRect();
-    const colors = ['#ff6a3d','#3ecfb2','#4a7cff','#f6bd4e','#8b7dff','#ff6f9f'];
-    for (let i=0;i<14;i++) {
-      const d = document.createElement('span');
-      d.className = 'confetti';
-      d.style.left = `${r.left + r.width/2}px`; d.style.top = `${r.top + r.height/2}px`;
-      d.style.background = colors[i % colors.length];
-      d.style.setProperty('--dx', `${(Math.random()-.5)*180}px`);
-      d.style.setProperty('--dy', `${-40 - Math.random()*120}px`);
-      d.style.setProperty('--rot', `${(Math.random()-.5)*360}deg`);
-      d.style.animationDelay = `${i*0.018}s`;
-      document.body.appendChild(d);
-      setTimeout(() => d.remove(), 1300);
-    }
-  });
 
   renderFilters();
   render();
