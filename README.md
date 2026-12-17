@@ -103,7 +103,7 @@ python -m http.server 8765 -d dist
   "site": {
     "name": "作品墙",
     "eyebrow": "WORKS · 2026",
-    "heading": "把做过的，摆出来。",
+    "heading": "把做过的，摆出来",
     "intro": "……",
     "owner": "董奥奇",
     "github_user": "abckfc4",
