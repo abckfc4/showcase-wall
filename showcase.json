@@ -84,25 +84,25 @@
         "记忆"
       ],
       "summary": "压缩可以降采样，原文不许消失。",
-      "description": "DSH 的上下文压缩会把一段对话折成摘要，折完原话很难找回来。这个插件把每条原话、事实、线索、日记、经验都放进本地公开格式文件里，事实带 ref 指回原话，旧版本用 supersedes 取代而不删除。检索支持 BM25、精确串匹配，也可选本地语义向量 bge-small-zh-v1.5。",
+      "description": "DSH 的上下文压缩会把一段对话折成摘要，折完原话很难找回来。这个插件把每条原话、事实、线索、日记、经验都放进本地公开格式文件里，事实带 ref 指回原话，旧版本用 supersedes 取代而不删除。检索支持 BM25、精确串匹配，也可选本地语义向量 bge-small-zh-v1.5；1.0 起加入反思报告与历史回填。",
       "highlights": [
-        "36 个工具：原文、事实、线索、方法卡、情绪、里程碑……",
+        "31 个工具：原文、事实、线索、方法卡、反思报告……",
         "原话带 rid 可取回原文；事实带 ref 与 supersedes",
-        "JSONL + Markdown 落盘，不锁死在数据库里",
-        "公开版自测 74 项通过，MIT 许可"
+        "反思先看近 3 天尾部，再从头回填；游标与报告落盘",
+        "公开版自测 75 + 28 项通过，MIT 许可"
       ],
       "stats": [
         [
-          "36",
+          "31",
           "个工具"
         ],
         [
-          "74",
+          "103",
           "项测试通过"
         ]
       ],
       "repo": "abckfc4/dsh-memory-tracks",
-      "version": "0.9.10",
+      "version": "1.0.0",
       "local_path": "../oss/dsh-memory-tracks",
       "command": {
         "label": "克隆仓库",
@@ -112,6 +112,10 @@
         {
           "label": "GitHub 仓库",
           "href": "https://github.com/abckfc4/dsh-memory-tracks"
+        },
+        {
+          "label": "Release v1.0.0",
+          "href": "https://github.com/abckfc4/dsh-memory-tracks/releases/tag/v1.0.0"
         }
       ]
     },
